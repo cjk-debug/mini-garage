@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" fill="none">
+  <defs>
+    <radialGradient id="dgShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#151413" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#151413" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#151413" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dgBody" x1="80" y1="360" x2="520" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff3b4e"/>
+      <stop offset="45%" stop-color="#e4002b"/>
+      <stop offset="100%" stop-color="#9e001c"/>
+    </linearGradient>
+    <linearGradient id="dgCanopy" x1="210" y1="360" x2="360" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#383c42"/>
+      <stop offset="100%" stop-color="#151413"/>
+    </linearGradient>
+    <linearGradient id="dgChrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f7f7"/>
+      <stop offset="50%" stop-color="#b5b8bd"/>
+      <stop offset="100%" stop-color="#5d6168"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground Contact Shadow -->
+  <ellipse cx="300" cy="542" rx="235" ry="30" fill="url(#dgShadow)"/>
+
+  <!-- Rear Aero Wing & Twin Fins -->
+  <path d="M108 394 L144 344 L178 344 L162 404 Z" fill="#1b1a19"/>
+  <path d="M122 350 L176 350 L168 362 L114 362 Z" fill="#ffc72c"/>
+  <path d="M446 392 L486 382 L498 408 L452 422 Z" fill="#232120"/>
+
+  <!-- Main Sculpted Track Racer Body -->
+  <path d="M68 468 C74 422 108 392 168 386 L252 382 C298 378 368 386 438 406 C490 420 530 440 538 466 C542 480 530 492 508 494 L94 494 C76 494 65 484 68 468 Z" fill="url(#dgBody)"/>
+
+  <!-- Racing Yellow Livery Stripe -->
+  <path d="M104 446 C185 436 338 434 496 456 L486 468 C332 448 182 450 98 460 Z" fill="#ffc72c"/>
+  <path d="M132 424 L256 418 L244 430 L122 434 Z" fill="#ffffff" opacity="0.88"/>
+
+  <!-- Side Intake Vent & Splitter -->
+  <path d="M236 446 L312 444 L298 474 L224 474 Z" fill="#1b1a19"/>
+  <path d="M64 484 L538 484 C536 496 522 502 504 502 L92 502 C74 502 64 494 64 484 Z" fill="#1c1b1a"/>
+  <path d="M482 488 L544 482 L538 495 L476 498 Z" fill="#ffc72c"/>
+
+  <!-- Bubble Cockpit Canopy -->
+  <path d="M188 394 C216 362 278 352 338 364 C372 372 394 388 402 404 L214 404 C198 404 188 400 188 394 Z" fill="url(#dgCanopy)"/>
+  <path d="M226 368 C264 360 310 362 346 374 C318 372 268 372 222 378 Z" fill="#ffffff" opacity="0.28"/>
+
+  <!-- Headlight Accent -->
+  <path d="M472 442 L516 452 L506 462 L464 452 Z" fill="#ffffff" opacity="0.9"/>
+
+  <!-- Rear Wheel -->
+  <g transform="translate(160, 488)">
+    <circle r="48" fill="#141414"/>
+    <circle r="36" fill="#292826"/>
+    <circle r="30" fill="url(#dgChrome)"/>
+    <circle r="22" fill="#181716"/>
+    <path d="M0 -22 L5 -6 L21 -7 L8 4 L13 20 L0 10 L-13 20 L-8 4 L-21 -7 L-5 -6 Z" fill="#ffc72c"/>
+    <circle r="7" fill="#e4002b"/>
+  </g>
+
+  <!-- Front Wheel -->
+  <g transform="translate(422, 492)">
+    <circle r="44" fill="#141414"/>
+    <circle r="33" fill="#292826"/>
+    <circle r="27" fill="url(#dgChrome)"/>
+    <circle r="20" fill="#181716"/>
+    <path d="M0 -20 L4 -5 L19 -6 L7 3 L12 18 L0 9 L-12 18 L-7 3 L-19 -6 L-4 -5 Z" fill="#ffc72c"/>
+    <circle r="6" fill="#e4002b"/>
+  </g>
+</svg>

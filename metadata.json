@@ -1,0 +1,6 @@
+{
+  "name": "Pit Stop Diecast — Collectible Garage",
+  "description": "Six curated diecast lineups, built for collectors. Explore Hot Wheels, Matchbox, and 1:64 scale icons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

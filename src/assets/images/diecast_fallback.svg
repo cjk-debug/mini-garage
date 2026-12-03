@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" fill="none">
+  <ellipse cx="300" cy="528" rx="200" ry="22" fill="#151413" fill-opacity="0.1"/>
+  <path d="M110 462 C118 424 148 408 192 402 L248 364 C268 352 326 352 360 364 L418 402 C464 410 494 426 502 460 C504 472 494 480 480 480 L124 480 C112 480 108 472 110 462 Z" fill="#e8e6e3" stroke="#151413" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M216 400 L254 370 C272 362 322 362 348 370 L390 400 Z" fill="#ffffff" stroke="#151413" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M132 438 L478 438" stroke="#e4002b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M148 450 L462 450" stroke="#ffc72c" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="192" cy="480" r="36" fill="#ffffff" stroke="#151413" stroke-width="6"/>
+  <circle cx="192" cy="480" r="14" fill="#e4002b"/>
+  <circle cx="412" cy="480" r="36" fill="#ffffff" stroke="#151413" stroke-width="6"/>
+  <circle cx="412" cy="480" r="14" fill="#e4002b"/>
+  <text x="300" y="575" text-anchor="middle" fill="#66625c" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="0.18em">1:64 DIECAST</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" fill="none">
+  <defs>
+    <radialGradient id="sbShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#151413" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#151413" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#151413" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sbBody" x1="80" y1="340" x2="520" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2a68b8"/>
+      <stop offset="55%" stop-color="#1b4d8e"/>
+      <stop offset="100%" stop-color="#123564"/>
+    </linearGradient>
+    <linearGradient id="sbChrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fafafa"/>
+      <stop offset="50%" stop-color="#b4b8bf"/>
+      <stop offset="100%" stop-color="#60656d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground Contact Shadow -->
+  <ellipse cx="300" cy="542" rx="235" ry="30" fill="url(#sbShadow)"/>
+
+  <!-- Roll Bar & Off-Road Roof Lights -->
+  <path d="M188 400 L206 346 L236 346 L248 400" stroke="#dfe2e6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="212" cy="340" r="8" fill="#ffc72c" stroke="#151413" stroke-width="2"/>
+  <circle cx="230" cy="340" r="8" fill="#ffc72c" stroke="#151413" stroke-width="2"/>
+
+  <!-- Cab & Rear Pickup Utility Bed -->
+  <path d="M238 402 L264 346 C268 338 276 334 288 334 L348 334 C362 334 372 340 384 358 L412 402 Z" fill="url(#sbBody)"/>
+  <!-- Windshield & Side Window -->
+  <path d="M272 344 L344 344 C354 344 362 348 370 362 L394 398 L266 398 Z" fill="#23262b"/>
+  <path d="M280 350 L338 350 L348 392 L274 392 Z" fill="#3a4048"/>
+  <path d="M286 354 L318 354 L302 388 L280 388 Z" fill="#ffffff" opacity="0.22"/>
+
+  <!-- Main Truck Lower Body -->
+  <path d="M84 406 L254 400 L414 400 L504 416 C520 420 530 432 532 448 L532 480 C532 488 524 494 510 494 L92 494 C80 494 74 486 76 474 L84 406 Z" fill="url(#sbBody)"/>
+
+  <!-- Classic White & Yellow Rally Side Stripes -->
+  <path d="M84 434 L498 434 L506 446 L82 446 Z" fill="#ffffff"/>
+  <path d="M82 448 L508 448 L512 456 L80 456 Z" fill="#ffc72c"/>
+  <path d="M80 458 L514 458 L516 464 L80 464 Z" fill="#e4002b"/>
+
+  <!-- Front Grille, Chrome Bumper & Headlights -->
+  <rect x="498" y="424" width="28" height="24" rx="3" fill="#1c1c1c"/>
+  <rect x="504" y="428" width="16" height="16" rx="2" fill="#e4002b"/>
+  <rect x="492" y="464" width="46" height="16" rx="4" fill="url(#sbChrome)"/>
+  <rect x="64" y="464" width="38" height="16" rx="4" fill="url(#sbChrome)"/>
+
+  <!-- Fender Flares -->
+  <path d="M108 486 C108 442 198 442 198 486 Z" fill="#151413"/>
+  <path d="M382 486 C382 442 472 442 472 486 Z" fill="#151413"/>
+
+  <!-- Rear Wheel -->
+  <g transform="translate(153, 488)">
+    <circle r="44" fill="#151413"/>
+    <circle r="33" fill="#2a2927"/>
+    <circle r="24" fill="url(#sbChrome)"/>
+    <circle r="15" fill="#1c1b1a"/>
+    <circle cx="0" cy="-14" r="3" fill="#ffffff"/>
+    <circle cx="13" cy="-4" r="3" fill="#ffffff"/>
+    <circle cx="8" cy="11" r="3" fill="#ffffff"/>
+    <circle cx="-8" cy="11" r="3" fill="#ffffff"/>
+    <circle cx="-13" cy="-4" r="3" fill="#ffffff"/>
+    <circle r="6" fill="#e4002b"/>
+  </g>
+
+  <!-- Front Wheel -->
+  <g transform="translate(427, 488)">
+    <circle r="44" fill="#151413"/>
+    <circle r="33" fill="#2a2927"/>
+    <circle r="24" fill="url(#sbChrome)"/>
+    <circle r="15" fill="#1c1b1a"/>
+    <circle cx="0" cy="-14" r="3" fill="#ffffff"/>
+    <circle cx="13" cy="-4" r="3" fill="#ffffff"/>
+    <circle cx="8" cy="11" r="3" fill="#ffffff"/>
+    <circle cx="-8" cy="11" r="3" fill="#ffffff"/>
+    <circle cx="-13" cy="-4" r="3" fill="#ffffff"/>
+    <circle r="6" fill="#e4002b"/>
+  </g>
+</svg>
